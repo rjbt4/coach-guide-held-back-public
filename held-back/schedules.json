@@ -1,0 +1,37 @@
+{
+  "Id": 1,
+  "Label": "Adatum Corporation - three-week synthetic staffing review",
+  "RangeStart": "2026-10-26",
+  "RangeEnd": "2026-11-15",
+  "Optimized": [
+    {"Id":1,"ShiftKey":"food-afternoon","BusinessDate":"2026-10-26","Location":"Studio-East","Role":"Food-Service","Start":"2026-10-26T14:00:00-04:00","End":"2026-10-26T17:00:00-04:00","Staff":10},
+    {"Id":2,"ShiftKey":"food-afternoon","BusinessDate":"2026-11-02","Location":"Studio-East","Role":"Food-Service","Start":"2026-11-02T14:00:00-05:00","End":"2026-11-02T17:00:00-05:00","Staff":10},
+    {"Id":3,"ShiftKey":"food-afternoon","BusinessDate":"2026-11-09","Location":"Studio-East","Role":"Food-Service","Start":"2026-11-09T14:00:00-05:00","End":"2026-11-09T17:00:00-05:00","Staff":10},
+    {"Id":4,"ShiftKey":"entry","BusinessDate":"2026-10-27","Location":"Gate-North","Role":"Admissions","Start":"2026-10-27T09:00:00-04:00","End":"2026-10-27T13:00:00-04:00","Staff":2},
+    {"Id":5,"ShiftKey":"stage","BusinessDate":"2026-10-28","Location":"Stage-A","Role":"Stage-Crew","Start":"2026-10-28T10:00:00-04:00","End":"2026-10-28T14:00:00-04:00","Staff":2},
+    {"Id":6,"ShiftKey":"cleanup","BusinessDate":"2026-10-29","Location":"Studio-West","Role":"Venue-Care","Start":"2026-10-29T18:00:00-04:00","End":"2026-10-29T22:00:00-04:00","Staff":2},
+    {"Id":7,"ShiftKey":"removed","BusinessDate":"2026-10-30","Location":"Gate-South","Role":"Admissions","Start":"2026-10-30T09:00:00-04:00","End":"2026-10-30T12:00:00-04:00","Staff":1},
+    {"Id":8,"ShiftKey":null,"BusinessDate":"2026-10-31","Location":"Stage-B","Role":"Stage-Crew","Start":"2026-10-31T12:00:00-04:00","End":"2026-10-31T16:00:00-04:00","Staff":1},
+    {"Id":9,"ShiftKey":"dst","BusinessDate":"2026-11-01","Location":"Studio-West","Role":"Venue-Care","Start":"2026-11-01T00:00:00-04:00","End":"2026-11-01T04:00:00-05:00","Staff":1},
+    {"Id":10,"ShiftKey":"unchanged","BusinessDate":"2026-11-03","Location":"Gate-North","Role":"Admissions","Start":"2026-11-03T09:00:00-05:00","End":"2026-11-03T13:00:00-05:00","Staff":2}
+  ],
+  "Published": [
+    {"Id":1,"ShiftKey":"food-afternoon","BusinessDate":"2026-10-26","Location":"Studio-East","Role":"Food-Service","Start":"2026-10-26T14:00:00-04:00","End":"2026-10-26T17:00:00-04:00","Staff":14},
+    {"Id":2,"ShiftKey":"food-afternoon","BusinessDate":"2026-11-02","Location":"Studio-East","Role":"Food-Service","Start":"2026-11-02T14:00:00-05:00","End":"2026-11-02T17:00:00-05:00","Staff":14},
+    {"Id":3,"ShiftKey":"food-afternoon","BusinessDate":"2026-11-09","Location":"Studio-East","Role":"Food-Service","Start":"2026-11-09T14:00:00-05:00","End":"2026-11-09T17:00:00-05:00","Staff":14},
+    {"Id":4,"ShiftKey":"entry","BusinessDate":"2026-10-27","Location":"Gate-North","Role":"Admissions","Start":"2026-10-27T10:00:00-04:00","End":"2026-10-27T14:00:00-04:00","Staff":2},
+    {"Id":5,"ShiftKey":"stage","BusinessDate":"2026-10-28","Location":"Stage-A","Role":"Stage-Crew","Start":"2026-10-28T10:00:00-04:00","End":"2026-10-28T16:00:00-04:00","Staff":2},
+    {"Id":6,"ShiftKey":"cleanup","BusinessDate":"2026-10-29","Location":"Studio-West","Role":"Venue-Care","Start":"2026-10-29T18:00:00-04:00","End":"2026-10-29T20:00:00-04:00","Staff":2},
+    {"Id":7,"ShiftKey":"added","BusinessDate":"2026-10-30","Location":"Stage-B","Role":"Stage-Crew","Start":"2026-10-30T18:00:00-04:00","End":"2026-10-30T21:00:00-04:00","Staff":2},
+    {"Id":8,"ShiftKey":null,"BusinessDate":"2026-10-31","Location":"Stage-B","Role":"Stage-Crew","Start":"2026-10-31T13:00:00-04:00","End":"2026-10-31T17:00:00-04:00","Staff":1},
+    {"Id":9,"ShiftKey":"dst","BusinessDate":"2026-11-01","Location":"Studio-West","Role":"Venue-Care","Start":"2026-11-01T00:00:00-04:00","End":"2026-11-01T04:00:00-05:00","Staff":1},
+    {"Id":10,"ShiftKey":"unchanged","BusinessDate":"2026-11-03","Location":"Gate-North","Role":"Admissions","Start":"2026-11-03T09:00:00-05:00","End":"2026-11-03T13:00:00-05:00","Staff":2}
+  ],
+  "Requirements": [
+    {"Id":1,"Location":"Studio-East","Role":"Food-Service","Start":"2026-10-26T14:00:00-04:00","End":"2026-10-26T17:00:00-04:00","Staff":10,"ForecastDemand":300},
+    {"Id":2,"Location":"Studio-East","Role":"Food-Service","Start":"2026-11-02T14:00:00-05:00","End":"2026-11-02T17:00:00-05:00","Staff":10,"ForecastDemand":320},
+    {"Id":3,"Location":"Studio-East","Role":"Food-Service","Start":"2026-11-09T14:00:00-05:00","End":"2026-11-09T17:00:00-05:00","Staff":10,"ForecastDemand":310},
+    {"Id":4,"Location":"Gate-North","Role":"Admissions","Start":"2026-10-27T09:00:00-04:00","End":"2026-10-27T13:00:00-04:00","Staff":2,"ForecastDemand":150},
+    {"Id":5,"Location":"Studio-West","Role":"Venue-Care","Start":"2026-10-29T18:00:00-04:00","End":"2026-10-29T22:00:00-04:00","Staff":2,"ForecastDemand":200}
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "Id": 2,
+  "Label": "Adatum Corporation - additional operating condition",
+  "RangeStart": "2026-11-02",
+  "RangeEnd": "2026-11-02",
+  "Optimized": [
+    {
+      "Id": 1,
+      "ShiftKey": "entry",
+      "BusinessDate": "2026-11-02",
+      "Location": "Studio-East",
+      "Role": "Food-Service",
+      "Start": "2026-11-02T14:00:00-05:00",
+      "End": "2026-11-02T17:00:00-05:00",
+      "Staff": 2
+    }
+  ],
+  "Published": [
+    {
+      "Id": 1,
+      "ShiftKey": "entry",
+      "BusinessDate": "2026-11-02",
+      "Location": "Studio-East",
+      "Role": "Food-Service",
+      "Start": "2026-11-02T15:00:00-05:00",
+      "End": "2026-11-02T18:00:00-05:00",
+      "Staff": 2
+    }
+  ],
+  "Requirements": [
+    {
+      "Id": 1,
+      "Location": "Studio-East",
+      "Role": "Food-Service",
+      "Start": "2026-11-02T14:00:00-05:00",
+      "End": "2026-11-02T17:00:00-05:00",
+      "Staff": 2,
+      "ForecastDemand": 100
+    }
+  ]
+}
