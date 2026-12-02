@@ -1,0 +1,302 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="1a32ebe3-f88e-45a4-8a2d-a97f30eca2d0" name="robtich@SLS2-2RJBT 2026-11-19 13:19:29" runUser="NORTHAMERICA\robtich" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-19T13:19:29.2818186-08:00" queuing="2026-11-19T13:19:29.2818192-08:00" start="2026-11-19T13:19:24.6397973-08:00" finish="2026-11-19T13:19:40.0462806-08:00" />
+  <TestSettings name="default" id="2c3dfee5-8839-4590-97d8-8b83b11c297a">
+    <Deployment runDeploymentRoot="robtich_SLS2-2RJBT_2026-11-19_13_19_29" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="4902d807-c280-4c0a-a8b7-c244f26919b3" testId="c1c86e6f-319b-a2b4-745e-e553be0e4150" testName="Scheduling.Tests.SchedulingTests.ExampleHasExactLaborAndPercent" computerName="SLS2-2RJBT" duration="00:00:00.0041831" startTime="2026-11-19T13:19:28.5571276-08:00" endTime="2026-11-19T13:19:28.5612094-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4902d807-c280-4c0a-a8b7-c244f26919b3" />
+    <UnitTestResult executionId="00853247-ac80-4850-8da3-d99ad3f71d30" testId="c08cd199-cabd-d40d-63b0-0a80dbd86d12" testName="Scheduling.Tests.SchedulingTests.InvalidEvidenceIsRejected" computerName="SLS2-2RJBT" duration="00:00:00.0078184" startTime="2026-11-19T13:19:28.5492576-08:00" endTime="2026-11-19T13:19:28.5569448-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="00853247-ac80-4850-8da3-d99ad3f71d30" />
+    <UnitTestResult executionId="47df89b3-5dee-4417-8d65-a5f0a43d50b6" testId="e419d57d-9ebd-14ce-9a8e-6f9384a66965" testName="Scheduling.Tests.SchedulingTests.MovedShiftPreservesCoverageChurnAndShortfall" computerName="SLS2-2RJBT" duration="00:00:00.0275213" startTime="2026-11-19T13:19:29.5079331-08:00" endTime="2026-11-19T13:19:29.5354724-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="47df89b3-5dee-4417-8d65-a5f0a43d50b6" />
+    <UnitTestResult executionId="b4341af3-321b-4d0c-b5f7-dafd6f9eb0ce" testId="68b34ce3-39bd-e9d6-1bc2-b09423f27b2d" testName="Scheduling.Tests.SchedulingTests.OvernightSplitsDailyLabor" computerName="SLS2-2RJBT" duration="00:00:00.5301623" startTime="2026-11-19T13:19:27.8316556-08:00" endTime="2026-11-19T13:19:28.3443910-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b4341af3-321b-4d0c-b5f7-dafd6f9eb0ce" />
+    <UnitTestResult executionId="13f43965-9d9e-4f43-b3cd-4b4b9145fbc2" testId="196ef65f-ffed-f6d6-ea17-883ed25521f2" testName="Scheduling.Tests.SchedulingTests.RecurrenceRequiresTheSameCoverageChangeNotJustTheSameSign" computerName="SLS2-2RJBT" duration="00:00:00.0007185" startTime="2026-11-19T13:19:28.5614149-08:00" endTime="2026-11-19T13:19:28.5620153-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="13f43965-9d9e-4f43-b3cd-4b4b9145fbc2" />
+    <UnitTestResult executionId="94f95ecb-4ebd-44ff-98b7-b23ba8bae2c6" testId="75d04ae5-b219-b3a3-c2d9-4602dcb460c2" testName="Scheduling.Tests.SchedulingTests.StableKeysConfirmChangesAndMissingKeysDoNotInventLineage" computerName="SLS2-2RJBT" duration="00:00:00.0189506" startTime="2026-11-19T13:19:30.6155909-08:00" endTime="2026-11-19T13:19:30.6157441-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="94f95ecb-4ebd-44ff-98b7-b23ba8bae2c6" />
+    <UnitTestResult executionId="4f37df81-d73c-40d4-9372-a898de80cc84" testId="9a169f10-9807-7cc0-f6d1-d9e520190d04" testName="Scheduling.Tests.SchedulingTests.ReviewsAreAuthorizedVersionedAndDurable" computerName="SLS2-2RJBT" duration="00:00:00.2290528" startTime="2026-11-19T13:19:29.2656783-08:00" endTime="2026-11-19T13:19:29.5028162-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4f37df81-d73c-40d4-9372-a898de80cc84" />
+    <UnitTestResult executionId="0c120de3-02bb-4775-ad82-5cad948d7a60" testId="fb7055f6-0e59-cb63-8eae-34538f8bc9e8" testName="Scheduling.Tests.SchedulingTests.RankingWaitsForHumanPolicyApproval" computerName="SLS2-2RJBT" duration="00:00:00.0007910" startTime="2026-11-19T13:19:30.5952147-08:00" endTime="2026-11-19T13:19:30.5958483-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0c120de3-02bb-4775-ad82-5cad948d7a60" />
+    <UnitTestResult executionId="5baa01cd-e705-45ce-8402-27ed9016253c" testId="a5fdb487-fc3f-965d-2b89-e398462831ef" testName="Scheduling.Tests.SchedulingTests.LocalAccountsPersistHashesRolesAndLockout" computerName="SLS2-2RJBT" duration="00:00:00.8491264" startTime="2026-11-19T13:19:29.7458282-08:00" endTime="2026-11-19T13:19:30.5949781-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5baa01cd-e705-45ce-8402-27ed9016253c" />
+    <UnitTestResult executionId="d39cbc3f-654a-4f77-a9c2-fa9f95a5e4b6" testId="becebb41-9a16-f715-0b2c-ee02a6d4b1b1" testName="Scheduling.Tests.SchedulingTests.RelativeThresholdHasMinimumBaselineAndInclusiveBoundary(end: &quot;2026-11-02T16:23:00-05:00&quot;, significant: False)" computerName="SLS2-2RJBT" duration="00:00:00.0040894" startTime="2026-11-19T13:19:29.2638936-08:00" endTime="2026-11-19T13:19:29.2649892-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d39cbc3f-654a-4f77-a9c2-fa9f95a5e4b6" />
+    <UnitTestResult executionId="03a5c080-46d8-4287-a65b-77636ea08506" testId="feb930c4-934c-ba75-2438-e5ada0fcd336" testName="Scheduling.Tests.SchedulingTests.InputLimitsAreEnforcedAtTheirBoundaries" computerName="SLS2-2RJBT" duration="00:00:00.1934191" startTime="2026-11-19T13:19:28.3590424-08:00" endTime="2026-11-19T13:19:28.5490244-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="03a5c080-46d8-4287-a65b-77636ea08506" />
+    <UnitTestResult executionId="c713cd30-7eca-442a-b839-9195287aa30d" testId="5cbb7e74-d8cf-5712-e2e2-9dc4a19f51da" testName="Scheduling.Tests.SchedulingTests.DaylightSavingUsesElapsedHours(start: &quot;2026-03-08T00:00:00-05:00&quot;, end: &quot;2026-03-08T04:00:00-04:00&quot;, hours: 3)" computerName="SLS2-2RJBT" duration="00:00:00.0006360" startTime="2026-11-19T13:19:29.2549626-08:00" endTime="2026-11-19T13:19:29.2554793-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c713cd30-7eca-442a-b839-9195287aa30d" />
+    <UnitTestResult executionId="bea2eecf-1184-4a3b-9f29-dff15435b1ee" testId="c9399659-57bb-5962-e63d-3d7c6dc23885" testName="Scheduling.Tests.SchedulingTests.DaylightSavingUsesElapsedHours(start: &quot;2026-11-01T00:00:00-04:00&quot;, end: &quot;2026-11-01T04:00:00-05:00&quot;, hours: 5)" computerName="SLS2-2RJBT" duration="00:00:00.0008563" startTime="2026-11-19T13:19:29.2540415-08:00" endTime="2026-11-19T13:19:29.2548331-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bea2eecf-1184-4a3b-9f29-dff15435b1ee" />
+    <UnitTestResult executionId="2dfd21b8-3695-4210-8e97-baca9672f255" testId="cad4073f-9da7-e2a0-2e21-7dc362d9cfef" testName="Scheduling.Tests.WebSecurityTests.RealHttpWorkflowEnforcesCookiesCsrfAndRoles" computerName="SLS2-2RJBT" duration="00:00:02.7568532" startTime="2026-11-19T13:19:27.8330801-08:00" endTime="2026-11-19T13:19:30.5690356-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2dfd21b8-3695-4210-8e97-baca9672f255" />
+    <UnitTestResult executionId="15cf497b-e35f-404f-b11e-7d83d4345502" testId="494fae7c-1f33-df27-fb89-ad0ff009c523" testName="Scheduling.Tests.SchedulingTests.MissingFoundryNeverCreatesMockSuccess" computerName="SLS2-2RJBT" duration="00:00:00.2079380" startTime="2026-11-19T13:19:29.5366113-08:00" endTime="2026-11-19T13:19:29.7451267-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="15cf497b-e35f-404f-b11e-7d83d4345502" />
+    <UnitTestResult executionId="32846078-c1d0-498e-8f4e-8d102f41581a" testId="49231d55-7782-3562-a722-ab1840206ffe" testName="Scheduling.Tests.SchedulingTests.WeeklyRecurrenceRequiresConsecutiveComparableChanges" computerName="SLS2-2RJBT" duration="00:00:00.0107776" startTime="2026-11-19T13:19:28.3580217-08:00" endTime="2026-11-19T13:19:28.3581654-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="32846078-c1d0-498e-8f4e-8d102f41581a" />
+    <UnitTestResult executionId="4e913325-b842-4cc9-8c22-7335db791df7" testId="61333e9d-3d60-a708-40fa-8cc50e7cfe9f" testName="Scheduling.Tests.WebSecurityTests.BrowserWorkflowLoadsSampleAndFitsDesktopAndMobile" computerName="SLS2-2RJBT" duration="00:00:09.3827987" startTime="2026-11-19T13:19:30.5695884-08:00" endTime="2026-11-19T13:19:39.9526649-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4e913325-b842-4cc9-8c22-7335db791df7" />
+    <UnitTestResult executionId="b0be345e-35c5-48a8-b8a6-f6d7db794ac6" testId="4476c648-7d1d-af84-307f-37784cb0f066" testName="Scheduling.Tests.SchedulingTests.FoundrySdkConstructsProjectOpenAIClient" computerName="SLS2-2RJBT" duration="00:00:00.6916878" startTime="2026-11-19T13:19:28.5621559-08:00" endTime="2026-11-19T13:19:29.2538049-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b0be345e-35c5-48a8-b8a6-f6d7db794ac6" />
+    <UnitTestResult executionId="cfc78b85-6e16-4eda-a311-18627eeb6ce7" testId="eab04126-d146-9a1f-b77d-6d8a4e8d2997" testName="Scheduling.Tests.SchedulingTests.RelativeThresholdHasMinimumBaselineAndInclusiveBoundary(end: &quot;2026-11-02T16:24:00-05:00&quot;, significant: True)" computerName="SLS2-2RJBT" duration="00:00:00.0007741" startTime="2026-11-19T13:19:29.2654072-08:00" endTime="2026-11-19T13:19:29.2655163-08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cfc78b85-6e16-4eda-a311-18627eeb6ce7" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Scheduling.Tests.WebSecurityTests.RealHttpWorkflowEnforcesCookiesCsrfAndRoles" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="cad4073f-9da7-e2a0-2e21-7dc362d9cfef">
+      <Execution id="2dfd21b8-3695-4210-8e97-baca9672f255" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.WebSecurityTests" name="RealHttpWorkflowEnforcesCookiesCsrfAndRoles" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.DaylightSavingUsesElapsedHours(start: &quot;2026-11-01T00:00:00-04:00&quot;, end: &quot;2026-11-01T04:00:00-05:00&quot;, hours: 5)" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="c9399659-57bb-5962-e63d-3d7c6dc23885">
+      <Execution id="bea2eecf-1184-4a3b-9f29-dff15435b1ee" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="DaylightSavingUsesElapsedHours" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.InvalidEvidenceIsRejected" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="c08cd199-cabd-d40d-63b0-0a80dbd86d12">
+      <Execution id="00853247-ac80-4850-8da3-d99ad3f71d30" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="InvalidEvidenceIsRejected" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.InputLimitsAreEnforcedAtTheirBoundaries" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="feb930c4-934c-ba75-2438-e5ada0fcd336">
+      <Execution id="03a5c080-46d8-4287-a65b-77636ea08506" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="InputLimitsAreEnforcedAtTheirBoundaries" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.MissingFoundryNeverCreatesMockSuccess" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="494fae7c-1f33-df27-fb89-ad0ff009c523">
+      <Execution id="15cf497b-e35f-404f-b11e-7d83d4345502" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="MissingFoundryNeverCreatesMockSuccess" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.DaylightSavingUsesElapsedHours(start: &quot;2026-03-08T00:00:00-05:00&quot;, end: &quot;2026-03-08T04:00:00-04:00&quot;, hours: 3)" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="5cbb7e74-d8cf-5712-e2e2-9dc4a19f51da">
+      <Execution id="c713cd30-7eca-442a-b839-9195287aa30d" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="DaylightSavingUsesElapsedHours" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.RecurrenceRequiresTheSameCoverageChangeNotJustTheSameSign" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="196ef65f-ffed-f6d6-ea17-883ed25521f2">
+      <Execution id="13f43965-9d9e-4f43-b3cd-4b4b9145fbc2" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="RecurrenceRequiresTheSameCoverageChangeNotJustTheSameSign" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.StableKeysConfirmChangesAndMissingKeysDoNotInventLineage" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="75d04ae5-b219-b3a3-c2d9-4602dcb460c2">
+      <Execution id="94f95ecb-4ebd-44ff-98b7-b23ba8bae2c6" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="StableKeysConfirmChangesAndMissingKeysDoNotInventLineage" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.MovedShiftPreservesCoverageChurnAndShortfall" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="e419d57d-9ebd-14ce-9a8e-6f9384a66965">
+      <Execution id="47df89b3-5dee-4417-8d65-a5f0a43d50b6" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="MovedShiftPreservesCoverageChurnAndShortfall" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.OvernightSplitsDailyLabor" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="68b34ce3-39bd-e9d6-1bc2-b09423f27b2d">
+      <Execution id="b4341af3-321b-4d0c-b5f7-dafd6f9eb0ce" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="OvernightSplitsDailyLabor" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.ReviewsAreAuthorizedVersionedAndDurable" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="9a169f10-9807-7cc0-f6d1-d9e520190d04">
+      <Execution id="4f37df81-d73c-40d4-9372-a898de80cc84" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="ReviewsAreAuthorizedVersionedAndDurable" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.FoundrySdkConstructsProjectOpenAIClient" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="4476c648-7d1d-af84-307f-37784cb0f066">
+      <Execution id="b0be345e-35c5-48a8-b8a6-f6d7db794ac6" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="FoundrySdkConstructsProjectOpenAIClient" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.RelativeThresholdHasMinimumBaselineAndInclusiveBoundary(end: &quot;2026-11-02T16:23:00-05:00&quot;, significant: False)" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="becebb41-9a16-f715-0b2c-ee02a6d4b1b1">
+      <Execution id="d39cbc3f-654a-4f77-a9c2-fa9f95a5e4b6" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="RelativeThresholdHasMinimumBaselineAndInclusiveBoundary" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.WeeklyRecurrenceRequiresConsecutiveComparableChanges" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="49231d55-7782-3562-a722-ab1840206ffe">
+      <Execution id="32846078-c1d0-498e-8f4e-8d102f41581a" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="WeeklyRecurrenceRequiresConsecutiveComparableChanges" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.RankingWaitsForHumanPolicyApproval" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="fb7055f6-0e59-cb63-8eae-34538f8bc9e8">
+      <Execution id="0c120de3-02bb-4775-ad82-5cad948d7a60" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="RankingWaitsForHumanPolicyApproval" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.ExampleHasExactLaborAndPercent" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="c1c86e6f-319b-a2b4-745e-e553be0e4150">
+      <Execution id="4902d807-c280-4c0a-a8b7-c244f26919b3" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="ExampleHasExactLaborAndPercent" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.WebSecurityTests.BrowserWorkflowLoadsSampleAndFitsDesktopAndMobile" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="61333e9d-3d60-a708-40fa-8cc50e7cfe9f">
+      <Execution id="4e913325-b842-4cc9-8c22-7335db791df7" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.WebSecurityTests" name="BrowserWorkflowLoadsSampleAndFitsDesktopAndMobile" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.LocalAccountsPersistHashesRolesAndLockout" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="a5fdb487-fc3f-965d-2b89-e398462831ef">
+      <Execution id="5baa01cd-e705-45ce-8402-27ed9016253c" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="LocalAccountsPersistHashesRolesAndLockout" />
+    </UnitTest>
+    <UnitTest name="Scheduling.Tests.SchedulingTests.RelativeThresholdHasMinimumBaselineAndInclusiveBoundary(end: &quot;2026-11-02T16:24:00-05:00&quot;, significant: True)" storage="c:\users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\scheduling.tests\bin\release\net10.0\scheduling.tests.dll" id="eab04126-d146-9a1f-b77d-6d8a4e8d2997">
+      <Execution id="cfc78b85-6e16-4eda-a311-18627eeb6ce7" />
+      <TestMethod codeBase="C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\tests\Scheduling.Tests\bin\Release\net10.0\Scheduling.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Scheduling.Tests.SchedulingTests" name="RelativeThresholdHasMinimumBaselineAndInclusiveBoundary" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="c1c86e6f-319b-a2b4-745e-e553be0e4150" executionId="4902d807-c280-4c0a-a8b7-c244f26919b3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c08cd199-cabd-d40d-63b0-0a80dbd86d12" executionId="00853247-ac80-4850-8da3-d99ad3f71d30" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e419d57d-9ebd-14ce-9a8e-6f9384a66965" executionId="47df89b3-5dee-4417-8d65-a5f0a43d50b6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="68b34ce3-39bd-e9d6-1bc2-b09423f27b2d" executionId="b4341af3-321b-4d0c-b5f7-dafd6f9eb0ce" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="196ef65f-ffed-f6d6-ea17-883ed25521f2" executionId="13f43965-9d9e-4f43-b3cd-4b4b9145fbc2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="75d04ae5-b219-b3a3-c2d9-4602dcb460c2" executionId="94f95ecb-4ebd-44ff-98b7-b23ba8bae2c6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9a169f10-9807-7cc0-f6d1-d9e520190d04" executionId="4f37df81-d73c-40d4-9372-a898de80cc84" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fb7055f6-0e59-cb63-8eae-34538f8bc9e8" executionId="0c120de3-02bb-4775-ad82-5cad948d7a60" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a5fdb487-fc3f-965d-2b89-e398462831ef" executionId="5baa01cd-e705-45ce-8402-27ed9016253c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="becebb41-9a16-f715-0b2c-ee02a6d4b1b1" executionId="d39cbc3f-654a-4f77-a9c2-fa9f95a5e4b6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="feb930c4-934c-ba75-2438-e5ada0fcd336" executionId="03a5c080-46d8-4287-a65b-77636ea08506" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5cbb7e74-d8cf-5712-e2e2-9dc4a19f51da" executionId="c713cd30-7eca-442a-b839-9195287aa30d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c9399659-57bb-5962-e63d-3d7c6dc23885" executionId="bea2eecf-1184-4a3b-9f29-dff15435b1ee" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cad4073f-9da7-e2a0-2e21-7dc362d9cfef" executionId="2dfd21b8-3695-4210-8e97-baca9672f255" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="494fae7c-1f33-df27-fb89-ad0ff009c523" executionId="15cf497b-e35f-404f-b11e-7d83d4345502" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="49231d55-7782-3562-a722-ab1840206ffe" executionId="32846078-c1d0-498e-8f4e-8d102f41581a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="61333e9d-3d60-a708-40fa-8cc50e7cfe9f" executionId="4e913325-b842-4cc9-8c22-7335db791df7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4476c648-7d1d-af84-307f-37784cb0f066" executionId="b0be345e-35c5-48a8-b8a6-f6d7db794ac6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eab04126-d146-9a1f-b77d-6d8a4e8d2997" executionId="cfc78b85-6e16-4eda-a311-18627eeb6ce7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="19" executed="19" passed="19" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.15)&#xD;
+[xUnit.net 00:00:01.26]   Discovering: Scheduling.Tests&#xD;
+[xUnit.net 00:00:01.32]   Discovered:  Scheduling.Tests&#xD;
+[xUnit.net 00:00:01.35]   Starting:    Scheduling.Tests&#xD;
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]&#xD;
+      No XML encryptor configured. Key {4a07c91a-6e2e-4682-a82a-9adf71362287} may be persisted to storage in unencrypted form.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web&#xD;
+info: Scheduling.Web.Services.ReferenceStore[0]&#xD;
+      No local reference state exists; initialization is required.&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+fail: Scheduling.Web[0]&#xD;
+      Request failed; trace 0HNQ6GB64CE9J.&#xD;
+      System.UnauthorizedAccessException: Only an authorized manager can approve or review.&#xD;
+         at Scheduling.Web.Services.AnalysisWorkflow.RequireManager(String role) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Services\AnalysisWorkflow.cs:line 60&#xD;
+         at Scheduling.Web.Services.AnalysisWorkflow.&lt;&gt;c__DisplayClass2_0.&lt;ApprovePolicyAsync&gt;b__0(ReferenceState state) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Services\AnalysisWorkflow.cs:line 12&#xD;
+         at Scheduling.Web.Services.ReferenceStore.UpdateAsync[T](Func`2 operation, CancellationToken cancellationToken) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Services\ReferenceStore.cs:line 30&#xD;
+         at Scheduling.Web.Services.ReferenceStore.UpdateAsync[T](Func`2 operation, CancellationToken cancellationToken) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Services\ReferenceStore.cs:line 55&#xD;
+         at Scheduling.Web.Pages.IndexModel.OnPostPolicyAsync() in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Pages\Index.cshtml.cs:line 35&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Convert[T](Object taskAsObject)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Execute(Object receiver, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeHandlerMethodAsync()&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeNextPageFilterAsync()&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Rethrow(PageHandlerExecutedContext context)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeInnerFilterAsync()&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeNextResourceFilter&gt;g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+         at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+         at Program.&lt;&gt;c.&lt;&lt;&lt;Main&gt;$&gt;b__0_9&gt;d.MoveNext() in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Program.cs:line 117&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]&#xD;
+      An unhandled exception has occurred while executing the request.&#xD;
+      System.UnauthorizedAccessException: Only an authorized manager can approve or review.&#xD;
+         at Scheduling.Web.Services.AnalysisWorkflow.RequireManager(String role) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Services\AnalysisWorkflow.cs:line 60&#xD;
+         at Scheduling.Web.Services.AnalysisWorkflow.&lt;&gt;c__DisplayClass2_0.&lt;ApprovePolicyAsync&gt;b__0(ReferenceState state) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Services\AnalysisWorkflow.cs:line 12&#xD;
+         at Scheduling.Web.Services.ReferenceStore.UpdateAsync[T](Func`2 operation, CancellationToken cancellationToken) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Services\ReferenceStore.cs:line 30&#xD;
+         at Scheduling.Web.Services.ReferenceStore.UpdateAsync[T](Func`2 operation, CancellationToken cancellationToken) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Services\ReferenceStore.cs:line 55&#xD;
+         at Scheduling.Web.Pages.IndexModel.OnPostPolicyAsync() in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Pages\Index.cshtml.cs:line 35&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Convert[T](Object taskAsObject)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Execute(Object receiver, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeHandlerMethodAsync()&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeNextPageFilterAsync()&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Rethrow(PageHandlerExecutedContext context)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeInnerFilterAsync()&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeNextResourceFilter&gt;g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+         at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+         at Program.&lt;&gt;c.&lt;&lt;&lt;Main&gt;$&gt;b__0_9&gt;d.MoveNext() in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Program.cs:line 117&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+fail: Scheduling.Web[0]&#xD;
+      Request failed; trace 0HNQ6GB64CE9T.&#xD;
+      System.InvalidOperationException: Review changed since it was opened. Reload before submitting.&#xD;
+         at Scheduling.Web.Services.AnalysisWorkflow.&lt;&gt;c__DisplayClass4_0.&lt;ReviewAsync&gt;b__0(ReferenceState state) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Services\AnalysisWorkflow.cs:line 48&#xD;
+         at Scheduling.Web.Services.ReferenceStore.UpdateAsync[T](Func`2 operation, CancellationToken cancellationToken) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Services\ReferenceStore.cs:line 30&#xD;
+         at Scheduling.Web.Services.ReferenceStore.UpdateAsync[T](Func`2 operation, CancellationToken cancellationToken) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Services\ReferenceStore.cs:line 55&#xD;
+         at Scheduling.Web.Pages.IndexModel.OnPostReviewAsync(Int32 id, Int32 findingId, Int32 expectedVersion, String digest, String decision, String reason) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Pages\Index.cshtml.cs:line 61&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Convert[T](Object taskAsObject)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Execute(Object receiver, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeHandlerMethodAsync()&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeNextPageFilterAsync()&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Rethrow(PageHandlerExecutedContext context)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeInnerFilterAsync()&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeNextResourceFilter&gt;g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+         at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+         at Program.&lt;&gt;c.&lt;&lt;&lt;Main&gt;$&gt;b__0_9&gt;d.MoveNext() in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Program.cs:line 117&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]&#xD;
+      An unhandled exception has occurred while executing the request.&#xD;
+      System.InvalidOperationException: Review changed since it was opened. Reload before submitting.&#xD;
+         at Scheduling.Web.Services.AnalysisWorkflow.&lt;&gt;c__DisplayClass4_0.&lt;ReviewAsync&gt;b__0(ReferenceState state) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Services\AnalysisWorkflow.cs:line 48&#xD;
+         at Scheduling.Web.Services.ReferenceStore.UpdateAsync[T](Func`2 operation, CancellationToken cancellationToken) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Services\ReferenceStore.cs:line 30&#xD;
+         at Scheduling.Web.Services.ReferenceStore.UpdateAsync[T](Func`2 operation, CancellationToken cancellationToken) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Services\ReferenceStore.cs:line 55&#xD;
+         at Scheduling.Web.Pages.IndexModel.OnPostReviewAsync(Int32 id, Int32 findingId, Int32 expectedVersion, String digest, String decision, String reason) in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Pages\Index.cshtml.cs:line 61&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Convert[T](Object taskAsObject)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.ExecutorFactory.GenericTaskHandlerMethod.Execute(Object receiver, Object[] arguments)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeHandlerMethodAsync()&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeNextPageFilterAsync()&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Rethrow(PageHandlerExecutedContext context)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.RazorPages.Infrastructure.PageActionInvoker.InvokeInnerFilterAsync()&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeNextResourceFilter&gt;g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State&amp; next, Scope&amp; scope, Object&amp; state, Boolean&amp; isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeFilterPipelineAsync&gt;g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.&lt;InvokeAsync&gt;g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)&#xD;
+         at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+         at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)&#xD;
+         at Program.&lt;&gt;c.&lt;&lt;&lt;Main&gt;$&gt;b__0_9&gt;d.MoveNext() in C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web\Program.cs:line 117&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.&lt;Invoke&gt;g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+warn: Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServer[8]&#xD;
+      The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert&#xD;
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]&#xD;
+      No XML encryptor configured. Key {9b4f3fc2-47bd-4d56-8fff-12e0d02ed26b} may be persisted to storage in unencrypted form.&#xD;
+info: Microsoft.Hosting.Lifetime[14]&#xD;
+      Now listening on: https://127.0.0.1:61088&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\robtich\azd-projects\universal-01-scheduling-optimization\packages\coach\src\Scheduling.Web&#xD;
+info: Scheduling.Web.Services.ReferenceStore[0]&#xD;
+      No local reference state exists; initialization is required.&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+warn: Microsoft.AspNetCore.Antiforgery.DefaultAntiforgery[8]&#xD;
+      The 'Cache-Control' and 'Pragma' headers have been overridden and set to 'no-cache, no-store' and 'no-cache' respectively to prevent caching of this response. Any response that uses antiforgery should not be cached.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+[xUnit.net 00:00:13.53]   Finished:    Scheduling.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
