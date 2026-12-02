@@ -1,0 +1,15 @@
+name: scheduling-investigation-dryrun
+metadata:
+  template: adatum-scheduling-starter@1.0.0
+infra:
+  provider: bicep
+  path: infra
+services:
+  web:
+    project: ./app
+    language: py
+    host: appservice
+hooks:
+  prepackage:
+    shell: pwsh
+    run: ./scripts/publish-helper.ps1

@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Server-only helper. Compiles the SUPPLIED calculator sources unchanged (linked, not copied). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>PolicyHelper</AssemblyName>
+    <CalculatorDir Condition="'$(CalculatorDir)' == ''">$(MSBuildThisFileDirectory)..\..\calculator\</CalculatorDir>
+  </PropertyGroup>
+  <!-- Linux App Service image may lack ICU; timezone data comes from /usr/share/zoneinfo. -->
+  <PropertyGroup Condition="$(RuntimeIdentifier.StartsWith('linux'))">
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(CalculatorDir)Scheduling.cs" Link="Supplied\Scheduling.cs" />
+    <Compile Include="$(CalculatorDir)ScheduleAnalysis.cs" Link="Supplied\ScheduleAnalysis.cs" />
+  </ItemGroup>
+</Project>

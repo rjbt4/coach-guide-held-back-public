@@ -1,0 +1,8 @@
+azure-ai-projects>=2.3.0
+azure-identity>=1.19.0
+python-dotenv>=1.0.1
+# Challenges 2-3 (local run of the web app and tests)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+azure-storage-blob>=12.23

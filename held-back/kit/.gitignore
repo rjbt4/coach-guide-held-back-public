@@ -1,0 +1,6 @@
+.env
+.azure/
+.private/
+evidence/
+__pycache__/
+.local/
